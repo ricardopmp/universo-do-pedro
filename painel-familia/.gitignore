@@ -1,0 +1,15 @@
+node_modules/
+dist/
+offline/
+.sites-runtime/
+.wrangler/
+.env*
+*.log
+*.sqlite*
+*.db
+.DS_Store
+Backups/
+Anexos/
+*.sqlite-*
+*.tar
+*.zip
