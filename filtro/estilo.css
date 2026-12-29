@@ -46,10 +46,20 @@ h1 strong{display:block;font-size:3em;letter-spacing:-.025em;line-height:.91;fon
 .vidro{background:#172957d8;border:1px solid #a6c7ff86;box-shadow:inset 0 1px #b7bafa2e}
 .convite .vidro,#alternativas .vidro{margin-top:13px}
 .texto{font-weight:700;font-size:15px;min-height:44px;color:var(--claro);padding:7px}
-.convite .texto{margin:7px 0 5px;color:#fff}
+.convite .texto{margin:5px 0 0;color:#fff}
 .texto svg{color:var(--ouro);width:18px}
 .privacidade{display:flex;gap:5px;color:#b3c7ea;font-size:13px;justify-content:center;align-items:center;padding-bottom:5px}
 .privacidade svg{width:15px}
+.recados{margin-top:clamp(10px,1.8vh,20px)}
+.recados h2{display:flex;align-items:center;gap:11px;color:var(--ouro);font-size:1.15rem;line-height:1.25}
+.recados h2:before,.recados h2:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#ffda82ab)}
+.recados h2:after{transform:rotate(180deg)}
+.recados>div{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:11px}
+.recados a{min-height:69px;flex-direction:column;gap:6px;padding:8px 1px;background:linear-gradient(150deg,#314775e8,#172958ed);border:1px solid #adcbff74;border-radius:16px;font-size:.94rem}
+.recados a:hover,.recados a:focus-visible{background:#334c84;border-color:var(--ouro)}
+.recados svg{width:24px;height:24px;color:#9cdeff}
+.recados a:nth-child(2) svg{color:#ffe19c}
+.recados a:nth-child(3) svg{color:#dfc6ff}
 @media (hover:hover){button:hover,a:hover{filter:brightness(1.13)}.texto:hover{text-decoration:underline}}
 @media(max-height:720px) and (max-width:779px){
  #capa{padding-top:max(12px,var(--alto))}
@@ -115,7 +125,7 @@ dialog .redondo{position:absolute;right:7px;top:10px;background:none}
  .arte .dourada{right:6%;bottom:10%;width:13%}
  .convite{grid-area:2/2;align-self:start;padding-top:0;width:min(90%,375px)}
  .chamada{font-size:clamp(20px,2vw,24px);margin:20px 0 25px}
- .convite .texto{margin:14px 0}
+ .convite .texto{margin:9px 0 1px}
  .data{font-size:14px}.privacidade{font-size:14px}
  #estudio{width:min(100%,980px);grid-template-columns:49% 48%;grid-template-rows:1fr auto 1fr;column-gap:3%;row-gap:20px;padding:22px 4%}
  header{grid-area:1/2;align-self:end}
@@ -140,5 +150,37 @@ dialog .redondo{position:absolute;right:7px;top:10px;background:none}
  .modelos{margin:4px auto 13px}.modelos button{font-size:13px;padding:5px}
  .modelos i{width:25px}.linha .botao{font-size:14px}#visor{width:calc((var(--altura) - 32px) * .5625)}
  h2{font-size:18px}.ajuste button{font-size:12px}
+}
+@media(max-width:779px) and (orientation:portrait){
+ .arte{min-height:135px}
+ .logo{font-size:clamp(20px,min(7.5vw,3.35vh),34px)}
+ .chamada{margin:8px 0 15px}
+ .convite .botao{min-height:50px}
+ .convite .texto{margin:3px 0 0}
+ .recados{margin-top:clamp(8px,1.5vh,18px)}
+ .recados>div{gap:7px;margin-top:9px}
+}
+@media(max-width:779px) and (max-height:705px) and (orientation:portrait){
+ #capa{padding-inline:16px;padding-top:max(10px,var(--alto))}
+ .arte{min-height:118px}
+ .chamada{font-size:17px;margin:6px 0 11px}
+ .convite .botao{min-height:44px;font-size:16px}
+ .convite .vidro{margin-top:10px}
+ .recados a{min-height:56px;font-size:14px;gap:4px;padding:6px 0}
+ .recados svg{width:21px;height:21px}
+ .recados h2{font-size:1.05rem}
+}
+@media(min-width:780px) and (max-height:850px){
+ #capa{padding-block:24px}
+ .logo{font-size:clamp(30px,min(4.3vw,6vh),50px)}
+ .chamada{margin:12px 0 18px}
+}
+@media(orientation:landscape) and (max-height:600px){
+ #capa{padding-block:10px}
+ .logo{font-size:22px}.chamada{margin:6px 0 10px}
+ .recados{margin-top:5px}.recados h2{font-size:1rem}
+ .recados>div{margin-top:6px;gap:5px;grid-template-columns:1.4fr 1fr 1fr}
+ .recados a{min-height:44px;flex-direction:row;font-size:.875rem;gap:4px}
+ .recados svg{width:17px;height:17px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
