@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#081433">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; font-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Filtro da festa • O Universo do Pedro</title>
+  <meta name="description" content="Tire uma foto com as molduras do primeiro aninho do Pedro e compartilhe nos Stories.">
+  <link rel="icon" href="./assets/favicon.svg">
+  <link rel="preload" as="font" href="./assets/fredoka-latin-700-normal.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./estilo.css">
+  <script src="./molduras.js" defer></script>
+  <script src="./camera.js" defer></script>
+</head>
+<body data-modo="inicio">
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="camera" viewBox="0 0 24 24"><path d="M3.7 6.5H7L8.7 4h6.6L17 6.5h3.3A1.7 1.7 0 0 1 22 8.2v10.1a1.7 1.7 0 0 1-1.7 1.7H3.7A1.7 1.7 0 0 1 2 18.3V8.2a1.7 1.7 0 0 1 1.7-1.7Z"/><circle cx="12" cy="13" r="4.2"/></symbol>
+    <symbol id="galeria" viewBox="0 0 24 24"><rect width="19" height="17" x="2.5" y="3.5" rx="3"/><path d="m3.5 17 4-4a1.6 1.6 0 0 1 2.5 0l2 2 3.8-4a1.6 1.6 0 0 1 2.4 0l3.3 3.3"/><circle cx="8.5" cy="8.5" r="1.35"/></symbol>
+    <symbol id="brilho" viewBox="0 0 24 24"><path d="M9.5 5c.9 5.8 1.8 7.1 7.5 8.5-5.7 1.3-6.8 2.7-7.5 8.5-.9-5.7-2-7.2-7.5-8.5 5.5-1.4 6.7-2.8 7.5-8.5Z"/><path d="M18 2v7m-3.5-3.5h7"/></symbol>
+    <symbol id="escudo" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4.5v2"/></symbol>
+    <symbol id="voltar" viewBox="0 0 24 24"><path d="M21 12H3l7-7m-7 7 7 7"/></symbol>
+    <symbol id="trocar" viewBox="0 0 24 24"><path d="M21 4v6h-6m6 0a9.1 9.1 0 0 0-16.7-3M3 20v-6h6m-6 0a9.1 9.1 0 0 0 16.7 3"/></symbol>
+    <symbol id="relogio" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8.7"/><path d="m19 6 1.6-1.6M10 1.5h4M12 8v5l3 1.6"/></symbol>
+    <symbol id="partilhar" viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M6 10H4a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2"/></symbol>
+    <symbol id="salvar" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4c0 1.2.8 2 2 2h14c1.2 0 2-.8 2-2v-4"/></symbol>
+    <symbol id="sair" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+    <symbol id="ajuda" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 5.2 2.1C13 12.2 12 12.2 12 14m0 3v.1"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+    <symbol id="estrela" viewBox="0 0 100 100"><path fill="currentColor" stroke="none" d="M50 0C55 40 58 43 91 50 58 57 55 60 50 100 45 60 42 57 9 50 42 43 45 40 50 0Z"/></symbol>
+  </svg>
+  <main>
+    <section id="capa" aria-labelledby="marca">
+      <div class="logo">
+        <h1 id="marca">O Universo do <strong>Pedro</strong></h1>
+        <svg class="orbita" viewBox="0 0 350 140" aria-hidden="true">
+          <path fill="currentColor" stroke="none" d="M59 72C-40 163 321 111 334 39 310 100 -23 143 59 72Z"/>
+          <use href="#estrela" x="313" y="17" width="43" height="43"/><use href="#estrela" x="5" y="25" width="22" height="22"/>
+          <use href="#estrela" x="291" y="94" width="17" height="17" fill="white"/>
+        </svg>
+      </div>
+      <div class="arte" aria-hidden="true">
+        <img id="mascote" src="./assets/pedro.webp" alt="" fetchpriority="high">
+        <i class="astro saturno"></i><i class="astro dourada"></i>
+        <svg class="s1"><use href="#estrela"/></svg><svg class="s2"><use href="#estrela"/></svg>
+      </div>
+      <div class="convite">
+        <p class="data">1 ANINHO <span>✦</span> 16.01.2027</p>
+        <p class="chamada">Tire uma foto com o filtro da festa<br>e compartilhe nos Stories!</p>
+        <button class="botao sol" data-acao="camera"><svg><use href="#camera"/></svg>Abrir câmera</button>
+        <button class="botao vidro" data-acao="galeria"><svg><use href="#galeria"/></svg>Escolher da galeria</button>
+        <button class="texto" id="previa"><svg><use href="#brilho"/></svg>Ver as 3 molduras</button>
+        <p class="privacidade"><svg><use href="#escudo"/></svg>Sua foto fica só no seu aparelho.</p>
+      </div>
+    </section>
+    <section id="estudio" aria-label="Câmera da festa" hidden>
+      <header>
+        <button id="volta" class="redondo" aria-label="Voltar ao início"><svg><use href="#voltar"/></svg></button>
+        <h2 id="etapa" tabindex="-1">Escolha a moldura</h2>
+        <button class="redondo" data-acao="ajuda" aria-label="Como postar no Instagram"><svg><use href="#ajuda"/></svg></button>
+      </header>
+      <div id="visor">
+        <video muted autoplay playsinline id="video" hidden></video>
+        <canvas width="1080" height="1920" id="foto" hidden aria-label="Sua foto"></canvas>
+        <div id="amostra" hidden><svg><use href="#camera"/></svg>Sua foto aqui</div>
+        <canvas width="1080" height="1920" id="moldura" aria-label="Moldura da festa"></canvas>
+        <output aria-live="polite" id="contagem"></output>
+      </div>
+      <div class="painel">
+        <div class="modelos" role="group" aria-label="Molduras">
+          <button data-opcao="0" aria-pressed="true"><i class="mini"></i>Pedro</button>
+          <button data-opcao="1" aria-pressed="false"><i class="astro foguete"></i>Foguete</button>
+          <button data-opcao="2" aria-pressed="false"><i class="astro dourada"></i>Estrelas</button>
+        </div>
+        <div id="amostra-acoes" hidden>
+          <div class="linha">
+            <button class="botao sol" data-acao="camera"><svg><use href="#camera"/></svg>Câmera</button>
+            <button class="botao vidro" data-acao="galeria"><svg><use href="#galeria"/></svg>Galeria</button>
+          </div>
+          <button class="texto" id="transparente"><svg><use href="#salvar"/></svg>Baixar só a moldura em PNG</button>
+        </div>
+        <div id="camera-acoes" hidden>
+          <div class="linha disparo">
+            <button id="timer" aria-label="Temporizador de três segundos" aria-pressed="false"><svg><use href="#relogio"/></svg>3 s</button>
+            <button id="captura" aria-label="Tirar foto"><svg><use href="#camera"/></svg></button>
+            <button id="inverter" aria-label="Trocar câmera"><svg><use href="#trocar"/></svg>Virar</button>
+          </div>
+          <button class="texto" data-acao="galeria"><svg><use href="#galeria"/></svg>Usar a galeria</button>
+        </div>
+        <div id="edicao-acoes" hidden>
+          <div class="ajuste">
+            <button id="encaixe">Encaixar</button><input id="zoom" aria-label="Zoom da foto" type="range" min="1" max="3" step=".001" value="1"><button id="centraliza">Centralizar</button>
+          </div>
+          <div class="linha">
+            <button class="botao sol" id="salva"><svg><use href="#salvar"/></svg>Salvar foto</button>
+            <button class="botao vidro" id="compartilha"><svg><use href="#partilhar"/></svg>Compartilhar</button>
+            <button class="botao vidro" id="stories" data-acao="ajuda" hidden>Como postar</button>
+          </div>
+          <button class="texto" id="outra"><svg><use href="#trocar"/></svg>Outra foto</button>
+        </div>
+      </div>
+    </section>
+    <input type="file" id="arquivo" accept="image/*" hidden>
+    <aside id="espera" hidden><div class="spinner"></div><span id="status" role="status"></span><button id="cancela" class="texto">Cancelar</button></aside>
+    <dialog id="aviso" aria-labelledby="titulo">
+      <button class="redondo" id="fechar" autofocus aria-label="Fechar"><svg><use href="#sair"/></svg></button>
+      <h2 id="titulo"></h2>
+      <div id="mensagem"></div>
+      <img id="resultado" alt="Foto pronta para salvar" hidden>
+      <div id="area-salvar" hidden>
+        <a id="download" class="botao sol" download><svg><use href="#salvar"/></svg>Baixar imagem</a>
+        <p id="dica">No iPhone, mantenha o dedo sobre a imagem e escolha salvar em Fotos.</p>
+      </div>
+      <div id="alternativas" hidden>
+        <button class="botao sol" data-acao="galeria"><svg><use href="#galeria"/></svg>Escolher da galeria</button>
+        <button class="botao vidro" id="nativa"><svg><use href="#camera"/></svg>Usar câmera do celular</button>
+      </div>
+      <a id="recado" class="texto" href="https://universo-do-pedro-recados.fairhome2.chatgpt.site/" target="_blank" rel="noopener noreferrer" hidden>Deixar um recado para o Pedro<svg><use href="#link"/></svg></a>
+    </dialog>
+    <input type="file" id="direta" accept="image/*" capture="user" hidden>
+    <noscript>Ative o JavaScript para abrir a câmera e usar as molduras.</noscript>
+  </main>
+</body>
+</html>
